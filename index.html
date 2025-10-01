@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Excellent Power Controls</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="homestyle.css" />
+</head>
+<body class="bg-[#1e1e1e] text-gray-100 font-sans">
+
+  <!-- Header -->
+  <header class="flex justify-between items-center px-6 py-4 bg-black sticky top-0 z-50">
+    <img src="images/logo.png" alt="Logo" class="h-10" />
+
+    <!-- Desktop Nav -->
+    <nav class="space-x-6 hidden md:block">
+      <a href="#" class="hover:text-red-600">Home</a>
+      <a href="#" class="hover:text-red-600">Products</a>
+      <a href="#" class="hover:text-red-600">About</a>
+      <a href="#" class="hover:text-red-600">Contact</a>
+    </nav>
+
+    <!-- Mobile Menu Button -->
+    <div class="md:hidden">
+      <button id="menu-btn" class="text-white focus:outline-none">
+        ☰
+      </button>
+    </div>
+  </header>
+
+<!-- Mobile Nav -->
+<nav id="mobile-menu" class="overflow-hidden max-h-0 transition-all duration-500 ease-in-out md:hidden bg-black">
+  <div class="flex flex-col space-y-4 px-6 py-4">
+    <a href="#" class="hover:text-red-600">Home</a>
+    <a href="#" class="hover:text-red-600">Products</a>
+    <a href="#" class="hover:text-red-600">About</a>
+    <a href="#" class="hover:text-red-600">Contact</a>
+  </div>
+</nav>
+
+
+
+  <!-- Hero Slider -->
+  <section class="relative">
+    <div class="swiper hero-swiper h-[80vh]">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide relative">
+          <img src="images/hero1.jpg" class="w-full h-full object-cover" alt="Slide 1" />
+          <div class="absolute inset-0 bg-black/50 flex justify-center items-center">
+            <h1 class="text-4xl md:text-6xl font-bold text-white animate-fade-in">Excellent Support to Your System</h1>
+          </div>
+        </div>
+        <div class="swiper-slide relative">
+          <img src="images/hero2.jpg" class="w-full h-full object-cover" alt="Slide 2" />
+          <div class="absolute inset-0 bg-black/50 flex justify-center items-center">
+            <h1 class="text-4xl md:text-6xl font-bold text-white animate-fade-in">Engineered for Reliability</h1>
+          </div>
+        </div>
+        <div class="swiper-slide relative">
+          <img src="images/hero3.jpg" class="w-full h-full object-cover" alt="Slide 2" />
+          <div class="absolute inset-0 bg-black/50 flex justify-center items-center">
+            <h1 class="text-4xl md:text-6xl font-bold text-white animate-fade-in">Powering Precision. Delivering Performance</h1>
+          </div>
+        </div>
+        <div class="swiper-slide relative">
+          <img src="images/hero4.jpg" class="w-full h-full object-cover" alt="Slide 2" />
+          <div class="absolute inset-0 bg-black/50 flex justify-center items-center">
+            <h1 class="text-4xl md:text-6xl font-bold text-white animate-fade-in">Built to Endure. Engineered to Excel.</h1>
+          </div>
+        </div>
+        <div class="swiper-slide relative">
+          <img src="images/hero5.jpg" class="w-full h-full object-cover" alt="Slide 2" />
+          <div class="absolute inset-0 bg-black/50 flex justify-center items-center">
+            <h1 class="text-4xl md:text-6xl font-bold text-white animate-fade-in">Smart Control for Smarter Systems.</h1>
+          </div>
+        </div>        
+        <!-- Add more slides as needed -->
+      </div>
+    </div>
+  </section>
+
+
+<!-- About Section -->
+ <section class="bg-[#121212] py-16 px-6 md:px-20">
+  <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12 fade-up">
+    <!-- Left image -->
+    <div class="w-full md:w-1/2">
+      <img src="images/about.jpg" alt="About Us" class="rounded-lg shadow-lg" />
+    </div>
+
+    <!-- Right content -->
+    <div class="w-full md:w-1/2 text-center md:text-left">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">Who We Are</h2>
+      <p class="text-gray-300 text-lg leading-relaxed mb-4">
+        With decades of industrial experience, Excellent Power Controls delivers
+        high-performance systems engineered to perfection. Our commitment to quality
+        and client satisfaction powers industries across India and beyond.
+      </p>
+      <p class="text-gray-400">
+        From custom control panels to automation solutions, our machines are
+        built to endure and designed to impress. We're not just manufacturers —
+        we're your partners in power.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Clients Section -->
+<section class="bg-[#121212] py-10 fade-up bg-cover bg-center" style="background-image: url('images/clients-bg.jpg');">
+  <h2 class="text-center text-2xl md:text-3xl font-semibold mb-6">Trusted By</h2>
+  <div class="overflow-hidden relative">
+    <div class="flex items-center gap-8 animate-marquee px-6">
+      <!-- Client Logos -->
+      <!-- Original Set -->
+      <div class="bg-white w-32 h-32 flex items-center justify-center rounded-md shadow-md">
+        <img src="images/client1.png" alt="Client 1" class="max-h-full max-w-full object-contain" />
+      </div>
+      <div class="bg-white w-32 h-32 flex items-center justify-center rounded-md shadow-md">
+        <img src="images/client2.png" alt="Client 2" class="max-h-full max-w-full object-contain" />
+      </div>
+      <div class="bg-white w-32 h-32 flex items-center justify-center rounded-md shadow-md">
+        <img src="images/client3.png" alt="Client 3" class="max-h-full max-w-full object-contain" />
+      </div>
+      <div class="bg-white w-32 h-32 flex items-center justify-center rounded-md shadow-md">
+        <img src="images/client4.png" alt="Client 4" class="max-h-full max-w-full object-contain" />
+      </div>
+      <div class="bg-white w-32 h-32 flex items-center justify-center rounded-md shadow-md">
+        <img src="images/client5.png" alt="Client 5" class="max-h-full max-w-full object-contain" />
+      </div>
+      <div class="bg-white w-32 h-32 flex items-center justify-center rounded-md shadow-md">
+        <img src="images/client6.png" alt="Client 6" class="max-h-full max-w-full object-contain" />
+      </div>
+      <div class="bg-white w-32 h-32 flex items-center justify-center rounded-md shadow-md">
+        <img src="images/client7.png" alt="Client 7" class="max-h-full max-w-full object-contain" />
+      </div>
+      <div class="bg-white w-32 h-32 flex items-center justify-center rounded-md shadow-md">
+        <img src="images/client8.png" alt="Client 8" class="max-h-full max-w-full object-contain" />
+      </div>
+      <div class="bg-white w-32 h-32 flex items-center justify-center rounded-md shadow-md">
+        <img src="images/client9.png" alt="Client 9" class="max-h-full max-w-full object-contain" />
+      </div>
+      <div class="bg-white w-32 h-32 flex items-center justify-center rounded-md shadow-md">
+        <img src="images/client10.png" alt="Client 10" class="max-h-full max-w-full object-contain" />
+      </div>
+      <div class="bg-white w-32 h-32 flex items-center justify-center rounded-md shadow-md">
+        <img src="images/client11.png" alt="Client 11" class="max-h-full max-w-full object-contain" />
+      </div>
+
+      <!-- Repeat Entire Set Again for Smooth Scroll -->
+      <div class="bg-white w-32 h-32 flex items-center justify-center rounded-md shadow-md">
+        <img src="images/client1.png" alt="Client 1" class="max-h-full max-w-full object-contain" />
+      </div>
+      <div class="bg-white w-32 h-32 flex items-center justify-center rounded-md shadow-md">
+        <img src="images/client2.png" alt="Client 2" class="max-h-full max-w-full object-contain" />
+      </div>
+      <div class="bg-white w-32 h-32 flex items-center justify-center rounded-md shadow-md">
+        <img src="images/client3.png" alt="Client 3" class="max-h-full max-w-full object-contain" />
+      </div>
+      <div class="bg-white w-32 h-32 flex items-center justify-center rounded-md shadow-md">
+        <img src="images/client4.png" alt="Client 4" class="max-h-full max-w-full object-contain" />
+      </div>
+      <div class="bg-white w-32 h-32 flex items-center justify-center rounded-md shadow-md">
+        <img src="images/client5.png" alt="Client 5" class="max-h-full max-w-full object-contain" />
+      </div>
+      <div class="bg-white w-32 h-32 flex items-center justify-center rounded-md shadow-md">
+        <img src="images/client6.png" alt="Client 6" class="max-h-full max-w-full object-contain" />
+      </div>
+      <div class="bg-white w-32 h-32 flex items-center justify-center rounded-md shadow-md">
+        <img src="images/client7.png" alt="Client 7" class="max-h-full max-w-full object-contain" />
+      </div>
+      <div class="bg-white w-32 h-32 flex items-center justify-center rounded-md shadow-md">
+        <img src="images/client8.png" alt="Client 8" class="max-h-full max-w-full object-contain" />
+      </div>
+      <div class="bg-white w-32 h-32 flex items-center justify-center rounded-md shadow-md">
+        <img src="images/client9.png" alt="Client 9" class="max-h-full max-w-full object-contain" />
+      </div>
+      <div class="bg-white w-32 h-32 flex items-center justify-center rounded-md shadow-md">
+        <img src="images/client10.png" alt="Client 10" class="max-h-full max-w-full object-contain" />
+      </div>
+      <div class="bg-white w-32 h-32 flex items-center justify-center rounded-md shadow-md">
+        <img src="images/client11.png" alt="Client 11" class="max-h-full max-w-full object-contain" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-[#1a1a1a] py-16 px-6 fade-up">
+  <h2 class="text-2xl md:text-3xl font-semibold text-center mb-12">Our Solutions</h2>
+  
+  <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+    
+<!-- First Card -->
+<div class="relative group rounded-lg overflow-hidden shadow-lg border border-gray-700 hover:shadow-xl transition duration-300">
+  <img src="images/icon1.png" alt="Solution 1" class="w-full h-60 object-cover transition duration-300 group-hover:brightness-75">
+  
+  <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black/80 to-transparent">
+    <h3 class="text-lg font-bold text-white transition-transform duration-300 group-hover:-translate-y-4">Industrial Control Panels</h3>
+    
+    <div class="solution-hover mt-2 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-4 group-hover:translate-y-0">
+      <p class="text-sm text-gray-300 mb-3">Tailor-made control systems for precision and safety.</p>
+      <a href="#" class="btn-viewmore">View More →</a>
+    </div>
+  </div>
+</div>
+
+<!-- Second Card -->
+<div class="relative group rounded-lg overflow-hidden shadow-lg border border-gray-700 hover:shadow-xl transition duration-300">
+  <img src="images/icon2.png" alt="Solution 2" class="w-full h-60 object-cover transition duration-300 group-hover:brightness-75">
+  
+  <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black/80 to-transparent">
+    <h3 class="text-lg font-bold text-white transition-transform duration-300 group-hover:-translate-y-4">Power Distribution Systems</h3>
+    
+    <div class="solution-hover mt-2 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-4 group-hover:translate-y-0">
+      <p class="text-sm text-gray-300 mb-3">Efficient, scalable power delivery for all industries.</p>
+      <a href="#" class="btn-viewmore">View More →</a>
+    </div>
+  </div>
+</div>
+
+<!-- Third Card -->
+<div class="relative group rounded-lg overflow-hidden shadow-lg border border-gray-700 hover:shadow-xl transition duration-300">
+  <img src="images/icon3.png" alt="Solution 3" class="w-full h-60 object-cover transition duration-300 group-hover:brightness-75">
+  
+  <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black/80 to-transparent">
+    <h3 class="text-lg font-bold text-white transition-transform duration-300 group-hover:-translate-y-4">Automation Solutions</h3>
+    
+    <div class="solution-hover mt-2 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-4 group-hover:translate-y-0">
+      <p class="text-sm text-gray-300 mb-3">Upgrade efficiency with custom automation.</p>
+      <a href="#" class="btn-viewmore">View More →</a>
+    </div>
+  </div>
+</div>
+
+
+  </div>
+</section>
+
+
+<footer class="bg-black text-gray-300 py-14 px-6 mt-12">
+  <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+    <!-- Company Info -->
+    <div>
+      <img src="images/logo.png" alt="Logo" class="h-10 mb-4">
+      <p class="text-sm text-gray-400">
+        Excellent Power Controls delivers engineered solutions designed to power and protect your business.
+      </p>
+    </div>
+
+    <!-- Products -->
+    <div>
+      <h4 class="text-lg font-semibold mb-4 text-white">Products</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#" class="hover:text-red-500">Control Panels</a></li>
+        <li><a href="#" class="hover:text-red-500">Power Distribution</a></li>
+        <li><a href="#" class="hover:text-red-500">Automation</a></li>
+        <li><a href="#" class="hover:text-red-500">Custom Solutions</a></li>
+      </ul>
+    </div>
+
+    <!-- Company -->
+    <div>
+      <h4 class="text-lg font-semibold mb-4 text-white">Company</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#" class="hover:text-red-500">About Us</a></li>
+        <li><a href="#" class="hover:text-red-500">Careers</a></li>
+        <li><a href="#" class="hover:text-red-500">Support</a></li>
+        <li><a href="#" class="hover:text-red-500">Downloads</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div>
+      <h4 class="text-lg font-semibold mb-4 text-white">Contact</h4>
+      <ul class="space-y-2 text-sm">
+        <li>📍 B-97, II Cross, 1st stage,
+            Peenya Industrial Estate,
+            Bengaluru - 560 058</li>
+        <li>📞 +91 9611117103</li>
+        <li>☎️ +91 80 40965501 / 02</li>
+        <li>✉️ ramu@excellentpowercontrols.com</li>
+        <li class="flex space-x-4 mt-2">
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Bottom -->
+  <div class="text-center text-sm text-gray-500 mt-10 border-t border-gray-700 pt-6">
+    © 2025 Excellent Power Controls. All rights reserved.
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+<script>
+// Initialize Swiper
+const swiper = new Swiper('.hero-swiper', {
+  loop: true,
+  autoplay: {
+    delay: 4000,
+    disableOnInteraction: false,
+  },
+  effect: 'fade',
+  on: {
+    slideChangeTransitionStart: function () {
+      // Get all slide texts and reset them
+      document.querySelectorAll('.swiper-slide h1').forEach((el) => {
+        el.classList.remove('animate-fade-in');
+        void el.offsetWidth; // Force reflow to restart animation
+        el.classList.add('animate-fade-in');
+      });
+    }
+  }
+});
+// Mobile nav toggle
+const menuBtn = document.getElementById('menu-btn');
+const mobileMenu = document.getElementById('mobile-menu');
+
+let menuOpen = false;
+
+menuBtn.addEventListener('click', () => {
+  menuOpen = !menuOpen;
+
+  if (menuOpen) {
+    mobileMenu.classList.remove('max-h-0');
+    mobileMenu.classList.add('max-h-[300px]'); // or whatever height covers the full menu
+  } else {
+    mobileMenu.classList.remove('max-h-[300px]');
+    mobileMenu.classList.add('max-h-0');
+  }
+});
+
+// Fade-up on scroll
+const fadeEls = document.querySelectorAll('.fade-up');
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+  });
+}, { threshold: 0.2 });
+
+fadeEls.forEach(el => observer.observe(el));
+
+</script>
+
+</body>
+</html>
